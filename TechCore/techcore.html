@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TechCore PC Shop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a class="nav-logo" href="#">
+      <div class="nav-logo-icon">
+        <svg viewBox="0 0 14 14"><polygon points="7,1 13,4 13,10 7,13 1,10 1,4"/></svg>
+      </div>
+      TECH<span>CORE</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#builds">Pre-Built PCs</a></li>
+      <li><a href="#parts">Parts</a></li>
+      <li><a href="#custom">Custom Build</a></li>
+      <li><a href="#deals">Deals</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="nav-cart">🛒 Cart <span class="cart-badge">0</span></a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-circuit"></div>
+    <div class="hero-scanline"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Est. 2019 — Philippines' No.1 PC Shop <span class="blink">█</span></div>
+      <h1>BUILD YOUR<br><span class="cyan">ULTIMATE</span><br><span class="outline">MACHINE</span></h1>
+      <p class="hero-desc">Premium PC parts, expert custom builds, and pre-configured rigs for gaming, content creation, and professional workloads. Built by enthusiasts, for enthusiasts.</p>
+      <div class="hero-ctas">
+        <a href="#builds" class="btn-cyan">Shop Pre-Builts →</a>
+        <a href="#custom" class="btn-outline">Configure Custom Build</a>
+      </div>
+      <div class="hero-badges">
+        <div class="badge"><div class="badge-dot"></div> Free delivery ₱5k+</div>
+        <div class="badge"><div class="badge-dot"></div> 1-Year Warranty</div>
+        <div class="badge"><div class="badge-dot"></div> Expert Support</div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="featured-pc-card">
+        <div class="fpc-top">
+          <div class="fpc-label">// Featured Build</div>
+          <div class="fpc-badge">New Arrival</div>
+        </div>
+        <div class="fpc-visual">
+          <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600&q=80" alt="TechCore Apex Pro Gaming PC" loading="lazy"/>
+          <div class="fpc-visual-overlay"></div>
+        </div>
+        <div class="fpc-info">
+          <div class="fpc-name">TechCore Apex Pro</div>
+          <div class="fpc-tier">High-Performance Gaming Rig</div>
+          <div class="fpc-specs">
+            <div class="spec-item"><strong>CPU</strong> Intel i9-14900K</div>
+            <div class="spec-item"><strong>GPU</strong> RTX 4090 24GB</div>
+            <div class="spec-item"><strong>RAM</strong> 64GB DDR5</div>
+            <div class="spec-item"><strong>SSD</strong> 2TB NVMe Gen5</div>
+          </div>
+          <div class="fpc-price-row">
+            <div class="fpc-price"><span>₱</span>189,995</div>
+            <a href="#builds" class="btn-outline" style="font-size:0.6rem;padding:0.5rem 1rem;">View Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-item"><span class="marquee-sep">//</span> RTX 4090</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> Intel Core i9-14900K</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> AMD Ryzen 9 7950X</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> DDR5 RAM</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> PCIe Gen5 NVMe</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> Z790 Motherboards</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> 1440p 165Hz Monitors</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> 240mm AIO Coolers</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> Mechanical Keyboards</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> RTX 4090</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> Intel Core i9-14900K</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> AMD Ryzen 9 7950X</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> DDR5 RAM</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> PCIe Gen5 NVMe</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> Z790 Motherboards</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> 1440p 165Hz Monitors</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> 240mm AIO Coolers</div>
+      <div class="marquee-item"><span class="marquee-sep">//</span> Mechanical Keyboards</div>
+    </div>
+  </div>
+
+  <!-- PRE-BUILT PCS -->
+  <section class="builds" id="builds">
+    <div class="section-eyebrow reveal">Pre-Configured Systems</div>
+    <div class="section-title reveal reveal-delay-1">PRE-BUILT<br>PCS</div>
+    <div class="builds-grid">
+
+      <div class="build-card reveal reveal-delay-1">
+        <div class="build-tier-bar tier-entry"></div>
+        <div style="position:relative;overflow:hidden;">
+          <img class="build-img" src="https://images.unsplash.com/photo-1587202372616-b43abea06c2a?w=600&q=80" alt="TechCore Ignite Entry Level Gaming PC" loading="lazy"/>
+          <div class="build-img-overlay"></div>
+        </div>
+        <div class="build-inner">
+          <div class="build-tier-label"><div class="tier-pip pip-entry"></div> Entry Level</div>
+          <div class="build-name">TechCore<br>Ignite</div>
+          <div class="build-sub">1080p Gaming · Everyday Use</div>
+          <div class="build-specs">
+            <div class="build-spec"><span class="build-spec-key">CPU</span><span class="build-spec-val">Intel i5-13400F</span></div>
+            <div class="build-spec"><span class="build-spec-key">GPU</span><span class="build-spec-val">RTX 4060 8GB</span></div>
+            <div class="build-spec"><span class="build-spec-key">RAM</span><span class="build-spec-val">16GB DDR4</span></div>
+            <div class="build-spec"><span class="build-spec-key">Storage</span><span class="build-spec-val">512GB NVMe SSD</span></div>
+            <div class="build-spec"><span class="build-spec-key">PSU</span><span class="build-spec-val">650W 80+ Bronze</span></div>
+          </div>
+          <div class="build-footer">
+            <div class="build-price"><span class="currency">₱</span>42,995</div>
+            <button class="build-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="build-card featured-build reveal reveal-delay-2">
+        <div class="build-tier-bar tier-mid"></div>
+        <div class="featured-tag">Best Seller</div>
+        <div style="position:relative;overflow:hidden;">
+          <img class="build-img" src="https://images.unsplash.com/photo-1587202372616-b43abea06c2a?w=600&q=80" alt="TechCore Phantom Mid Range Gaming PC" loading="lazy"/>
+          <div class="build-img-overlay"></div>
+        </div>
+        <div class="build-inner">
+          <div class="build-tier-label"><div class="tier-pip pip-mid"></div> Mid Range</div>
+          <div class="build-name">TechCore<br>Phantom</div>
+          <div class="build-sub">1440p Gaming · Streaming</div>
+          <div class="build-specs">
+            <div class="build-spec"><span class="build-spec-key">CPU</span><span class="build-spec-val">Intel i7-14700K</span></div>
+            <div class="build-spec"><span class="build-spec-key">GPU</span><span class="build-spec-val">RTX 4070 Ti 12GB</span></div>
+            <div class="build-spec"><span class="build-spec-key">RAM</span><span class="build-spec-val">32GB DDR5</span></div>
+            <div class="build-spec"><span class="build-spec-key">Storage</span><span class="build-spec-val">1TB NVMe Gen4</span></div>
+            <div class="build-spec"><span class="build-spec-key">PSU</span><span class="build-spec-val">850W 80+ Gold</span></div>
+          </div>
+          <div class="build-footer">
+            <div class="build-price"><span class="currency">₱</span>94,995</div>
+            <button class="build-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="build-card reveal reveal-delay-3">
+        <div class="build-tier-bar tier-high"></div>
+        <div style="position:relative;overflow:hidden;">
+          <img class="build-img" src="https://images.unsplash.com/photo-1587202372616-b43abea06c2a?w=600&q=80" alt="TechCore Apex Pro High End Gaming PC" loading="lazy"/>
+          <div class="build-img-overlay"></div>
+        </div>
+        <div class="build-inner">
+          <div class="build-tier-label"><div class="tier-pip pip-high"></div> High End</div>
+          <div class="build-name">TechCore<br>Apex Pro</div>
+          <div class="build-sub">4K Gaming · Content Creation</div>
+          <div class="build-specs">
+            <div class="build-spec"><span class="build-spec-key">CPU</span><span class="build-spec-val">Intel i9-14900K</span></div>
+            <div class="build-spec"><span class="build-spec-key">GPU</span><span class="build-spec-val">RTX 4090 24GB</span></div>
+            <div class="build-spec"><span class="build-spec-key">RAM</span><span class="build-spec-val">64GB DDR5</span></div>
+            <div class="build-spec"><span class="build-spec-key">Storage</span><span class="build-spec-val">2TB NVMe Gen5</span></div>
+            <div class="build-spec"><span class="build-spec-key">PSU</span><span class="build-spec-val">1000W 80+ Platinum</span></div>
+          </div>
+          <div class="build-footer">
+            <div class="build-price"><span class="currency">₱</span>189,995</div>
+            <button class="build-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PARTS CATALOG -->
+  <section id="parts">
+    <div class="parts-header reveal">
+      <div>
+        <div class="section-eyebrow">Individual Components</div>
+        <div class="section-title">PC PARTS<br>CATALOG</div>
+      </div>
+      <div class="parts-filter">
+        <button class="filter-btn active" onclick="filterParts(this,'all')">All</button>
+        <button class="filter-btn" onclick="filterParts(this,'cpu')">CPU</button>
+        <button class="filter-btn" onclick="filterParts(this,'gpu')">GPU</button>
+        <button class="filter-btn" onclick="filterParts(this,'ram')">RAM</button>
+        <button class="filter-btn" onclick="filterParts(this,'storage')">Storage</button>
+        <button class="filter-btn" onclick="filterParts(this,'mobo')">Motherboard</button>
+      </div>
+    </div>
+    <div class="parts-grid reveal reveal-delay-1" id="parts-grid"></div>
+  </section>
+
+  <!-- CUSTOM BUILD -->
+  <section class="custom-build" id="custom">
+    <div class="section-eyebrow reveal">Personalize Your Setup</div>
+    <div class="section-title reveal reveal-delay-1">CUSTOM PC<br>CONFIGURATOR</div>
+    <div class="custom-layout">
+      <div class="build-steps reveal reveal-delay-2">
+        <div class="build-step active">
+          <div class="step-num">// Step 01</div>
+          <div class="step-title">Choose CPU</div>
+          <div class="step-selection">Intel Core i7-14700K — ₱22,500</div>
+          <div class="step-arrow">›</div>
+        </div>
+        <div class="build-step">
+          <div class="step-num">// Step 02</div>
+          <div class="step-title">Motherboard</div>
+          <div class="step-selection">ASUS ROG STRIX Z790-E — ₱19,800</div>
+          <div class="step-arrow">›</div>
+        </div>
+        <div class="build-step">
+          <div class="step-num">// Step 03</div>
+          <div class="step-title">Graphics Card</div>
+          <div class="step-selection">NVIDIA RTX 4070 Ti 12GB — ₱42,000</div>
+          <div class="step-arrow">›</div>
+        </div>
+        <div class="build-step">
+          <div class="step-num">// Step 04</div>
+          <div class="step-title">RAM</div>
+          <div class="step-selection">Corsair Vengeance 32GB DDR5 — ₱8,500</div>
+          <div class="step-arrow">›</div>
+        </div>
+        <div class="build-step">
+          <div class="step-num">// Step 05</div>
+          <div class="step-title">Storage</div>
+          <div class="step-selection">Samsung 990 Pro 1TB NVMe — ₱5,200</div>
+          <div class="step-arrow">›</div>
+        </div>
+        <div class="build-step">
+          <div class="step-num">// Step 06</div>
+          <div class="step-title">PC Case</div>
+          <div class="step-selection">Lian Li PC-O11 Dynamic — ₱7,500</div>
+          <div class="step-arrow">›</div>
+        </div>
+        <div class="build-step">
+          <div class="step-num">// Step 07</div>
+          <div class="step-title">Power Supply</div>
+          <div class="step-selection">Seasonic Focus GX-850W — ₱5,800</div>
+          <div class="step-arrow">›</div>
+        </div>
+        <div class="build-step">
+          <div class="step-num">// Step 08</div>
+          <div class="step-title">CPU Cooler</div>
+          <div class="step-selection empty">— Not selected yet</div>
+          <div class="step-arrow">›</div>
+        </div>
+      </div>
+
+      <div class="build-summary reveal reveal-delay-3">
+        <div class="summary-title">// Build Summary</div>
+        <div class="summary-parts">
+          <div class="summary-part"><span class="summary-part-name">CPU</span><span class="summary-part-val">i7-14700K</span></div>
+          <div class="summary-part"><span class="summary-part-name">Motherboard</span><span class="summary-part-val">ROG Z790-E</span></div>
+          <div class="summary-part"><span class="summary-part-name">GPU</span><span class="summary-part-val">RTX 4070 Ti</span></div>
+          <div class="summary-part"><span class="summary-part-name">RAM</span><span class="summary-part-val">32GB DDR5</span></div>
+          <div class="summary-part"><span class="summary-part-name">Storage</span><span class="summary-part-val">1TB NVMe</span></div>
+          <div class="summary-part"><span class="summary-part-name">Case</span><span class="summary-part-val">Lian Li O11</span></div>
+          <div class="summary-part"><span class="summary-part-name">PSU</span><span class="summary-part-val">850W 80+ Gold</span></div>
+          <div class="summary-part"><span class="summary-part-name">Cooler</span><span class="summary-part-val empty-val">Not selected</span></div>
+        </div>
+        <div class="compat-bar">
+          <div class="compat-label"><span>Compatibility Check</span><span style="color:var(--green)">✓ Compatible</span></div>
+          <div class="compat-track"><div class="compat-fill" style="width:87%"></div></div>
+        </div>
+        <div class="summary-total">
+          <div class="summary-total-label">Estimated Total</div>
+          <div class="summary-total-price"><span>₱</span>111,300</div>
+        </div>
+        <a href="#" class="btn-cyan" style="width:100%;justify-content:center;clip-path:none;">Add Full Build to Cart</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEALS -->
+  <section class="deals" id="deals">
+    <div class="deals-bg"></div>
+    <div class="section-eyebrow reveal">Limited Time Offers</div>
+    <div class="section-title reveal reveal-delay-1">HOT<br>DEALS</div>
+    <div class="deals-grid">
+
+      <div class="deal-card hero-deal reveal reveal-delay-1">
+        <div class="deal-img-wrap">
+          <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?w=800&q=80" alt="NVIDIA RTX 4080 Super GPU" loading="lazy"/>
+        </div>
+        <div class="deal-body">
+          <div class="deal-badge badge-hot">🔥 Deal of the Week</div>
+          <div class="deal-name">NVIDIA GeForce RTX 4080 Super 16GB</div>
+          <div class="deal-model">ASUS TUF Gaming OC Edition</div>
+          <p class="deal-desc">The powerhouse GPU for 4K gaming and AI workloads. 10,240 CUDA cores, DLSS 3.5, and Frame Generation technology. Factory overclocked for maximum performance.</p>
+          <div class="deal-prices">
+            <div class="deal-price-now">₱62,500</div>
+            <div class="deal-price-was">₱75,000</div>
+            <div class="deal-save">Save ₱12,500</div>
+          </div>
+          <div class="deal-footer">
+            <div>
+              <div class="deal-timer">⏱ Ends in: <span id="deal-timer">23:14:08</span></div>
+              <div class="deal-stock-bar"><div class="deal-stock-fill" style="width:65%"></div></div>
+              <div class="deal-stock-note">35 units remaining</div>
+            </div>
+            <button class="build-btn" style="border-color:var(--orange);color:var(--orange);">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="deal-card reveal reveal-delay-2">
+        <div class="deal-img-wrap">
+          <img src="https://images.unsplash.com/photo-1555617981-dac3880eac6e?w=600&q=80" alt="AMD Ryzen 9 7900X CPU" loading="lazy"/>
+        </div>
+        <div class="deal-body">
+          <div class="deal-badge badge-sale">Sale</div>
+          <div class="deal-name">AMD Ryzen 9 7900X</div>
+          <div class="deal-model">12-Core / 24-Thread Processor</div>
+          <div class="deal-prices">
+            <div class="deal-price-now">₱18,500</div>
+            <div class="deal-price-was">₱24,000</div>
+          </div>
+          <div class="deal-save" style="margin-top:0.4rem;">Save ₱5,500 (23% off)</div>
+        </div>
+      </div>
+
+      <div class="deal-card reveal reveal-delay-3">
+        <div class="deal-img-wrap">
+          <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?w=600&q=80" alt="Gaming Peripherals Bundle Keyboard Mouse" loading="lazy"/>
+        </div>
+        <div class="deal-body">
+          <div class="deal-badge badge-bundle">Bundle</div>
+          <div class="deal-name">Gaming Peripherals Bundle</div>
+          <div class="deal-model">Keyboard + Mouse + Headset + Mousepad</div>
+          <div class="deal-prices">
+            <div class="deal-price-now">₱8,999</div>
+            <div class="deal-price-was">₱14,000</div>
+          </div>
+          <div class="deal-save" style="margin-top:0.4rem;">Save ₱5,001 (36% off)</div>
+        </div>
+      </div>
+
+      <div class="deal-card reveal reveal-delay-2">
+        <div class="deal-img-wrap">
+          <img src="https://images.unsplash.com/photo-1601737487795-dab272f52420?w=600&q=80" alt="Samsung 990 Pro NVMe SSD" loading="lazy"/>
+        </div>
+        <div class="deal-body">
+          <div class="deal-badge badge-sale">Sale</div>
+          <div class="deal-name">Samsung 990 Pro 2TB NVMe</div>
+          <div class="deal-model">PCIe Gen4 — 7,450 MB/s Read</div>
+          <div class="deal-prices">
+            <div class="deal-price-now">₱7,200</div>
+            <div class="deal-price-was">₱9,500</div>
+          </div>
+          <div class="deal-save" style="margin-top:0.4rem;">Save ₱2,300 (24% off)</div>
+        </div>
+      </div>
+
+      <div class="deal-card reveal reveal-delay-3">
+        <div class="deal-img-wrap">
+          <img src="https://images.unsplash.com/photo-1547119957-637f8679db1e?w=600&q=80" alt="LG UltraGear 27 inch Monitor" loading="lazy"/>
+        </div>
+        <div class="deal-body">
+          <div class="deal-badge badge-bundle">Bundle</div>
+          <div class="deal-name">27" 1440p 165Hz Monitor</div>
+          <div class="deal-model">LG UltraGear 27GP850-B</div>
+          <div class="deal-prices">
+            <div class="deal-price-now">₱19,995</div>
+            <div class="deal-price-was">₱26,000</div>
+          </div>
+          <div class="deal-save" style="margin-top:0.4rem;">Save ₱6,005 (23% off)</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WHY TECHCORE -->
+  <section class="why" id="about">
+    <div class="section-eyebrow reveal">Why Choose Us</div>
+    <div class="section-title reveal reveal-delay-1">THE TECHCORE<br>DIFFERENCE</div>
+    <div class="why-grid">
+      <div class="why-card reveal reveal-delay-1">
+        <div class="why-icon">🔧</div>
+        <div class="why-title">Expert Assembly</div>
+        <div class="why-desc">Every custom build is assembled by certified technicians with cable management, stress testing, and full QA before shipping.</div>
+      </div>
+      <div class="why-card reveal reveal-delay-2">
+        <div class="why-icon">🛡️</div>
+        <div class="why-title">1-Year Warranty</div>
+        <div class="why-desc">All pre-built systems come with a 1-year comprehensive warranty covering parts and labor, with doorstep pickup and delivery.</div>
+      </div>
+      <div class="why-card reveal reveal-delay-3">
+        <div class="why-icon">🚀</div>
+        <div class="why-title">Fast Shipping</div>
+        <div class="why-desc">Metro Manila delivery in 24–48 hours. Nationwide shipping via trusted couriers with real-time tracking on all orders.</div>
+      </div>
+      <div class="why-card reveal reveal-delay-4">
+        <div class="why-icon">💬</div>
+        <div class="why-title">Build Consultation</div>
+        <div class="why-desc">Not sure what to get? Our tech specialists are available 7 days a week to help you pick the right parts for your budget.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section>
+    <div class="section-eyebrow reveal">Real Customers</div>
+    <div class="section-title reveal reveal-delay-1">WHAT THEY<br>SAY</div>
+    <div class="testimonials-grid">
+      <div class="testi-card reveal reveal-delay-1">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-quote">Ordered the Phantom build and it arrived in 2 days fully assembled. The cable management inside was immaculate. Running games at 1440p ultra without a sweat.</div>
+        <div class="testi-author">
+          <div class="testi-avatar">JD</div>
+          <div><div class="testi-name">James D.</div><div class="testi-role">Gamer · Quezon City</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-delay-2">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-quote">Used TechCore's configurator to spec my editing rig. The team even called to double-check my RAM compatibility before building. That kind of service is rare.</div>
+        <div class="testi-author">
+          <div class="testi-avatar">SR</div>
+          <div><div class="testi-name">Sofia R.</div><div class="testi-role">Video Editor · Makati</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-delay-3">
+        <div class="testi-stars">★★★★☆</div>
+        <div class="testi-quote">Good prices on individual parts, especially the GPU deals. Shipping to Cebu took 4 days which is expected. The packaging was solid — everything arrived perfect.</div>
+        <div class="testi-author">
+          <div class="testi-avatar">MV</div>
+          <div><div class="testi-name">Miguel V.</div><div class="testi-role">PC Enthusiast · Cebu</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="newsletter-bg"></div>
+    <div class="newsletter-content reveal">
+      <div class="section-eyebrow" style="justify-content:center;">Stay Updated</div>
+      <h2>GET EARLY<br><span style="color:var(--cyan)">ACCESS</span></h2>
+      <p>Be first to know about new stock arrivals, flash sales, and exclusive bundle deals. No spam — just parts and deals.</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="your@email.com">
+        <button type="submit">Subscribe</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div>
+        <a class="footer-brand-name" href="#">TECH<span>CORE</span></a>
+        <p class="footer-tagline">Philippines' premier online PC shop. Parts, builds, and everything in between — built for builders.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Shop</h5>
+        <ul>
+          <li><a href="#">Pre-Built PCs</a></li>
+          <li><a href="#">CPUs</a></li>
+          <li><a href="#">Graphics Cards</a></li>
+          <li><a href="#">Motherboards</a></li>
+          <li><a href="#">RAM</a></li>
+          <li><a href="#">Storage</a></li>
+          <li><a href="#">Peripherals</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#">Custom PC Builder</a></li>
+          <li><a href="#">PC Assembly</a></li>
+          <li><a href="#">Upgrades</a></li>
+          <li><a href="#">Warranty Claims</a></li>
+          <li><a href="#">Tech Support</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#">About TechCore</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 TechCore PC Shop. All rights reserved. — Metro Manila, Philippines</div>
+      <div class="footer-socials">
+        <a href="#" class="social-btn">fb</a>
+        <a href="#" class="social-btn">ig</a>
+        <a href="#" class="social-btn">yt</a>
+        <a href="#" class="social-btn">dc</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const parts = [
+      { cat:'cpu',     img:'https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&q=80',  name:'Intel Core i9-14900K',      model:'24-Core / 32-Thread LGA1700',        price:'28,500', stock:'in-stock',  stockLabel:'In Stock' },
+      { cat:'cpu',     img:'https://images.unsplash.com/photo-1555617981-dac3880eac6e?w=400&q=80',     name:'AMD Ryzen 9 7950X',         model:'16-Core / 32-Thread AM5',            price:'28,000', stock:'in-stock',  stockLabel:'In Stock' },
+      { cat:'cpu',     img:'https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&q=80',  name:'Intel Core i7-14700K',      model:'20-Core / 28-Thread LGA1700',        price:'22,500', stock:'in-stock',  stockLabel:'In Stock' },
+      { cat:'cpu',     img:'https://images.unsplash.com/photo-1555617981-dac3880eac6e?w=400&q=80',     name:'AMD Ryzen 5 7600X',         model:'6-Core / 12-Thread AM5',             price:'13,500', stock:'in-stock',  stockLabel:'In Stock' },
+      { cat:'gpu',     img:'https://images.unsplash.com/photo-1591488320449-011701bb6704?w=400&q=80',  name:'NVIDIA RTX 4090',           model:'24GB GDDR6X — 16,384 CUDA Cores',    price:'94,000', stock:'low-stock', stockLabel:'Low Stock (3)' },
+      { cat:'gpu',     img:'https://images.unsplash.com/photo-1591488320449-011701bb6704?w=400&q=80',  name:'NVIDIA RTX 4080 Super',     model:'16GB GDDR6X — 10,240 CUDA Cores',    price:'62,500', stock:'in-stock',  stockLabel:'In Stock' },
+      { cat:'gpu',     img:'https://images.unsplash.com/photo-1591488320449-011701bb6704?w=400&q=80',  name:'NVIDIA RTX 4070 Ti',        model:'12GB GDDR6X — 7,680 CUDA Cores',     price:'42,000', stock:'in-stock',  stockLabel:'In Stock' },
+      { cat:'gpu',     img:'https://images.unsplash.com/photo-1591488320449-011701bb6704?w=400&q=80',  name:'AMD Radeon RX 7900 XTX',   model:'24GB GDDR6 — 6,144 Stream Procs',    price:'55,000', stock:'in-stock',  stockLabel:'In Stock' },
+      { cat:'ram',     img:'https://images.unsplash.com/photo-1562976540-1502c2145186?w=400&q=80',     name:'Corsair Dominator DDR5',    model:'32GB (2x16GB) 6000MHz CL30',         price:'9,500',  stock:'in-stock',  stockLabel:'In Stock' },
+      { cat:'ram',     img:'https://images.unsplash.com/photo-1562976540-1502c2145186?w=400&q=80',     name:'G.Skill Trident Z5 RGB',   model:'32GB (2x16GB) DDR5 6400MHz',         price:'10,200', stock:'in-stock',  stockLabel:'In Stock' },
+      { cat:'storage', img:'https://images.unsplash.com/photo-1601737487795-dab272f52420?w=400&q=80',  name:'Samsung 990 Pro 2TB',       model:'PCIe Gen4 NVMe M.2 — 7,450 MB/s',   price:'7,200',  stock:'in-stock',  stockLabel:'In Stock' },
+      { cat:'storage', img:'https://images.unsplash.com/photo-1601737487795-dab272f52420?w=400&q=80',  name:'WD Black SN850X 1TB',       model:'PCIe Gen4 NVMe M.2 — 7,300 MB/s',   price:'5,500',  stock:'low-stock', stockLabel:'Low Stock (8)' },
+      { cat:'mobo',    img:'https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&q=80',  name:'ASUS ROG Maximus Z790',     model:'Hero LGA1700 ATX DDR5',              price:'28,000', stock:'in-stock',  stockLabel:'In Stock' },
+      { cat:'mobo',    img:'https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&q=80',  name:'MSI MAG X670E Tomahawk',   model:'AM5 ATX DDR5',                       price:'16,500', stock:'in-stock',  stockLabel:'In Stock' },
+      { cat:'mobo',    img:'https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&q=80',  name:'Gigabyte Z790 Aorus Elite', model:'LGA1700 ATX DDR5',                  price:'14,800', stock:'in-stock',  stockLabel:'In Stock' },
+      { cat:'gpu',     img:'https://images.unsplash.com/photo-1591488320449-011701bb6704?w=400&q=80',  name:'NVIDIA RTX 4060 Ti',        model:'8GB GDDR6 — 4,352 CUDA Cores',      price:'24,500', stock:'in-stock',  stockLabel:'In Stock' },
+    ];
+
+    const cursor = document.getElementById('cursor');
+    const ring   = document.getElementById('cursor-ring');
+
+    function bindHover(els) {
+      els.forEach(el => {
+        el.addEventListener('mouseenter', () => { cursor.style.transform='scale(2.5)'; ring.style.transform='scale(1.8)'; ring.style.borderColor='var(--orange)'; });
+        el.addEventListener('mouseleave', () => { cursor.style.transform='scale(1)';   ring.style.transform='scale(1)';   ring.style.borderColor='var(--cyan)'; });
+      });
+    }
+
+    function renderParts(filter) {
+      const grid = document.getElementById('parts-grid');
+      const filtered = filter === 'all' ? parts : parts.filter(p => p.cat === filter);
+      grid.innerHTML = filtered.slice(0,8).map(p => `
+        <div class="part-card">
+          <div class="part-img-wrap">
+            <img src="${p.img}" alt="${p.name}" loading="lazy"/>
+          </div>
+          <div class="part-body">
+            <div class="part-category">${p.cat.toUpperCase()}</div>
+            <div class="part-name">${p.name}</div>
+            <div class="part-model">${p.model}</div>
+            <div class="part-stock ${p.stock}">● ${p.stockLabel}</div>
+            <div class="part-price-row">
+              <div class="part-price"><span class="currency">₱</span>${p.price}</div>
+              <button class="part-add">+</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+      bindHover(grid.querySelectorAll('.part-card, button'));
+    }
+
+    function filterParts(btn, cat) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderParts(cat);
+    }
+
+    renderParts('all');
+
+    /* Deal countdown */
+    function updateTimer() {
+      const el = document.getElementById('deal-timer');
+      if (!el) return;
+      const p = el.textContent.split(':').map(Number);
+      let [h,m,s] = p; s--;
+      if (s<0){s=59;m--;} if(m<0){m=59;h--;} if(h<0){h=23;m=59;s=59;}
+      el.textContent = `${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+    }
+    setInterval(updateTimer, 1000);
+
+    /* Custom cursor */
+    let mx=0,my=0,rx=0,ry=0;
+    document.addEventListener('mousemove', e => { mx=e.clientX; my=e.clientY; });
+    (function animate(){
+      rx+=(mx-rx)*0.1; ry+=(my-ry)*0.1;
+      cursor.style.left=mx-4+'px'; cursor.style.top=my-4+'px';
+      ring.style.left=rx-14+'px'; ring.style.top=ry-14+'px';
+      requestAnimationFrame(animate);
+    })();
+    bindHover(document.querySelectorAll('a,button,.build-card,.deal-card,.why-card,.build-step,.testi-card'));
+
+    /* Navbar scroll */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => { navbar.classList.toggle('scrolled', window.scrollY > 60); });
+
+    /* Scroll reveal */
+    const revealObs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); revealObs.unobserve(e.target); } });
+    }, { threshold:0.08 });
+    document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+    /* Build step toggle */
+    document.querySelectorAll('.build-step').forEach(step => {
+      step.addEventListener('click', () => {
+        document.querySelectorAll('.build-step').forEach(s => s.classList.remove('active'));
+        step.classList.add('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
